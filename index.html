@@ -3,121 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071326">
-  <meta name="description" content="A fan-made browser launcher for four classic Sonic game projects.">
+  <meta name="theme-color" content="#0878d0">
+  <meta name="description" content="A fan-made launcher for browser-based Sonic games.">
   <title>Sonic Origins Web</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="topbar">
-    <a class="brand" href="#" aria-label="Sonic Origins Web home">
-      <span class="brand-mark"><span></span><span></span><span></span></span>
-      <span>SONIC <b>ORIGINS</b><small>WEB COLLECTION</small></span>
-    </a>
-    <nav><a href="#collection">GAMES</a><a href="#about">ABOUT</a></nav>
-    <button class="icon-button" id="settings-open" aria-label="Open settings" title="Settings">⚙</button>
+    <a class="logo" href="./"><span class="logo-ring">◎</span><span>SONIC <b>ORIGINS</b><small>WEB</small></span></a>
+    <span class="top-label">GAME SELECT</span>
   </header>
-
   <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><i></i> FOUR CLASSIC ADVENTURES · ONE LAUNCHER</div>
-        <h1>READY, <span>SET,</span><br>GO!</h1>
-        <p class="hero-text">Pick your adventure. Jump straight into the action with this fan-made collection of browser-based Sonic games.</p>
-        <a class="primary-button" href="#collection">CHOOSE YOUR GAME <span>↘</span></a>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="sunburst"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div><div class="hero-ring ring-three"></div>
-        <div class="hero-speed">GOTTA<br>GO FAST!</div>
-        <div class="hero-caption">THE CLASSICS<br><b>LIVE ON.</b></div>
-      </div>
-      <div class="hero-bottom"><span>SELECT YOUR DESTINATION</span><span>SCROLL TO EXPLORE ↓</span></div>
-    </section>
-
-
-    <section class="game-detail section-wrap" id="game-detail" hidden aria-live="polite">
-      <button class="back-button" id="detail-back" type="button">← BACK TO COLLECTION</button>
-      <div class="detail-hero" id="detail-hero">
-        <div class="detail-art" id="detail-art" aria-hidden="true"><div class="detail-art-glow"></div><div class="detail-art-rings">◎ ◎ ◎</div><div class="detail-art-title" id="detail-art-title">SONIC</div><div class="detail-art-subtitle" id="detail-art-subtitle">THE HEDGEHOG</div></div>
-        <div class="detail-copy">
-          <p class="game-era" id="detail-era">THE CLASSIC ADVENTURE</p>
-          <h1 id="detail-title">Sonic the Hedgehog</h1>
-          <p class="detail-lead" id="detail-lead"></p>
-          <div class="detail-meta" id="detail-meta"></div>
-          <button class="primary-button detail-play" id="detail-play" type="button">PLAY THIS GAME <span>↗</span></button>
-        </div>
-      </div>
-      <div class="detail-columns">
-        <section class="detail-panel detail-overview"><p class="game-era">THE ADVENTURE</p><h2>About this game</h2><p id="detail-description"></p></section>
-        <section class="detail-panel"><p class="game-era">WHAT'S INSIDE</p><h2>Highlights</h2><ul class="detail-highlights" id="detail-highlights"></ul></section>
-        <section class="detail-panel"><p class="game-era">GOOD TO KNOW</p><h2>Before you play</h2><p id="detail-notes"></p></section>
-      </div>
-      <div class="detail-bottom"><span>SONIC ORIGINS WEB COLLECTION</span><span>UNOFFICIAL FAN-MADE GAME DIRECTORY</span></div>
-    </section>
-
-    <section class="collection section-wrap" id="collection">
-      <div class="section-heading">
-        <div><div class="eyebrow"><i></i> THE COLLECTION</div><h2>Choose a <span>game.</span></h2></div>
-        <label class="search-box"><span>⌕</span><input id="game-search" type="search" placeholder="Find a game..." aria-label="Search games"></label>
-      </div>
-      <div class="game-grid" id="game-grid">
-        <article class="game-card card-sonic1" data-game="sonic1" data-search="sonic 1 forever sonic one classic">
-          <div class="card-top"><span class="game-number">01</span><span class="status-pill"><i></i> BROWSER</span></div>
-          <div class="cover-art art-one"><div class="sun-disc"></div><div class="checker"></div><div class="cover-rings">◎ ◎ ◎</div><div class="cover-word">SONIC<br><b>THE HEDGEHOG</b></div><div class="cover-edition">FOREVER</div></div>
-          <div class="card-info"><div><p class="game-era">THE ORIGINAL ADVENTURE</p><h3>Sonic 1 Forever</h3></div><span class="card-arrow">↗</span></div>
-          <p class="card-desc">A refreshed take on the original 16-bit classic.</p>
-          <button class="launch-button" data-launch="sonic1">LAUNCH GAME <span>→</span></button>
+    <section class="select-screen">
+      <div class="screen-heading"><p>SONIC ORIGINS WEB</p><h1>SELECT GAME</h1></div>
+      <div class="games">
+        <article class="game game-one">
+          <div class="game-art"><span class="art-number">01</span><div class="art-logo">SONIC<small>THE HEDGEHOG</small></div><span class="art-sub">FOREVER</span></div>
+          <h2>Sonic 1 Forever</h2>
+          <a class="play" href="https://s1f.t4ctica1yt.workers.dev/" target="_blank" rel="noopener noreferrer">PLAY <span>▶</span></a>
         </article>
-        <article class="game-card card-sonic2" data-game="sonic2" data-search="sonic 2 absolute sonic two">
-          <div class="card-top"><span class="game-number">02</span><span class="status-pill"><i></i> BROWSER</span></div>
-          <div class="cover-art art-two"><div class="sun-disc"></div><div class="checker"></div><div class="cover-rings">◎ ◎</div><div class="cover-word">SONIC<br><b>THE HEDGEHOG 2</b></div><div class="cover-edition">ABSOLUTE</div></div>
-          <div class="card-info"><div><p class="game-era">TWO-PLAYER LEGEND</p><h3>Sonic 2 Absolute</h3></div><span class="card-arrow">↗</span></div>
-          <p class="card-desc">Race through the sequel's classic zones.</p>
-          <button class="launch-button" data-launch="sonic2">LAUNCH GAME <span>→</span></button>
+        <article class="game game-two">
+          <div class="game-art"><span class="art-number">02</span><div class="art-logo">SONIC<small>THE HEDGEHOG 2</small></div><span class="art-sub">ABSOLUTE</span></div>
+          <h2>Sonic 2 Absolute</h2>
+          <a class="play" href="https://s2a.t4ctica1yt.workers.dev/" target="_blank" rel="noopener noreferrer">PLAY <span>▶</span></a>
         </article>
-        <article class="game-card card-soniccd" data-game="soniccd" data-search="sonic cd compact disc time travel">
-          <div class="card-top"><span class="game-number">03</span><span class="status-pill"><i></i> BROWSER</span></div>
-          <div class="cover-art art-cd"><div class="planet planet-a"></div><div class="planet planet-b"></div><div class="cover-rings">◉ ◉ ◉</div><div class="cover-word">SONIC<br><b>CD</b></div><div class="cover-edition">TIME TRAVEL</div></div>
-          <div class="card-info"><div><p class="game-era">PAST · PRESENT · FUTURE</p><h3>Sonic CD</h3></div><span class="card-arrow">↗</span></div>
-          <p class="card-desc">Travel through time to save Little Planet.</p>
-          <button class="launch-button" data-launch="soniccd">LAUNCH GAME <span>→</span></button>
+        <article class="game game-cd">
+          <div class="game-art"><span class="art-number">03</span><div class="art-logo">SONIC<small>CD</small></div><span class="art-sub">TIME TRAVEL</span></div>
+          <h2>Sonic CD</h2>
+          <a class="play" href="https://hedgeplays2.github.io/Sonic-CD-Web/" target="_blank" rel="noopener noreferrer">PLAY <span>▶</span></a>
         </article>
-        <article class="game-card card-sonic3" data-game="sonic3" data-search="sonic 3 air sonic three and knuckles">
-          <div class="card-top"><span class="game-number">04</span><span class="status-pill"><i></i> BROWSER</span></div>
-          <div class="cover-art art-three"><div class="mountain"></div><div class="cover-rings">◎ ◎ ◎</div><div class="cover-word">SONIC 3<br><b>A.I.R.</b></div><div class="cover-edition">ANGELS ISLAND REVISITED</div></div>
-          <div class="card-info"><div><p class="game-era">THE ISLAND ADVENTURE</p><h3>Sonic 3 A.I.R.</h3></div><span class="card-arrow">↗</span></div>
-          <p class="card-desc">A modernized version of Sonic 3 &amp; Knuckles.</p>
-          <button class="launch-button" data-launch="sonic3">LAUNCH GAME <span>→</span></button>
+        <article class="game game-three">
+          <div class="game-art"><span class="art-number">04</span><div class="art-logo">SONIC 3<small>A.I.R.</small></div><span class="art-sub">ANGEL ISLAND REVISITED</span></div>
+          <h2>Sonic 3 A.I.R.</h2>
+          <a class="play" href="https://projects.sappharad.com/sonic3air_ios/20260328_beta/sonic3air_web.html" target="_blank" rel="noopener noreferrer">PLAY <span>▶</span></a>
         </article>
       </div>
-      <p class="no-results" id="no-results" hidden>No games match that search. Try another title!</p>
-    </section>
-
-    <section class="feature-strip section-wrap" id="about">
-      <div class="feature-icon">⚡</div><div><p class="game-era">MADE FOR THE LOVE OF SONIC</p><h2>One place. <span>Four worlds.</span></h2><p>This is an unofficial fan-made launcher. Each game is hosted by its respective project; this page simply helps you find and open them.</p></div>
-      <div class="feature-note"><b>PLEASE NOTE</b><br>Sonic 3 A.I.R. requires you to provide your own original game ROM. This launcher does not include game data.</div>
+      <p class="rom-note">Sonic 3 A.I.R. requires your own original Sonic 3 &amp; Knuckles ROM.</p>
     </section>
   </main>
-
-  <footer><span>SONIC ORIGINS WEB</span><span>UNOFFICIAL FAN PROJECT · NOT AFFILIATED WITH SEGA</span><a href="#top" aria-label="Back to top">↑ BACK TO TOP</a></footer>
-
-  <dialog id="settings-dialog" class="settings-dialog">
-    <div class="dialog-head"><div><p class="game-era">PERSONALIZE YOUR LAUNCHER</p><h2>Settings</h2></div><button class="icon-button" id="settings-close" aria-label="Close settings">✕</button></div>
-    <label class="setting-row"><span><b>Reduce motion</b><small>Turn off animated background effects.</small></span><input type="checkbox" id="reduce-motion"></label>
-    <label class="setting-row"><span><b>Compact game cards</b><small>Fit more games on the screen.</small></span><input type="checkbox" id="compact-cards"></label>
-    <button class="primary-button settings-done" id="settings-done">DONE</button>
-  </dialog>
-
-  <dialog id="launch-dialog" class="launch-dialog">
-    <button class="icon-button dialog-x" id="launch-close" aria-label="Close launch window">✕</button>
-    <div class="launch-kicker">NOW LOADING</div><h2 id="launch-title">Sonic</h2>
-    <p id="launch-note">The game will open in a new tab.</p>
-    <div class="launch-actions"><a class="primary-button" id="launch-confirm" href="#" target="_blank" rel="noopener noreferrer">OPEN GAME <span>↗</span></a><button class="secondary-button" id="launch-cancel">CANCEL</button></div>
-    <p class="launch-footnote" id="launch-footnote">If the new tab does not open, allow pop-ups for this site.</p>
-  </dialog>
+  <footer>UNOFFICIAL FAN-MADE LAUNCHER · NOT AFFILIATED WITH SEGA</footer>
 </body>
 </html>
